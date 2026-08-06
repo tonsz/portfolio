@@ -1,0 +1,11 @@
+- router mechanism
+- working links
+- other pages
+  - resume (html)
+  - now
+  - about
+- projects section
+  - content
+  - styling
+- contact section
+  - email h3 spacing
