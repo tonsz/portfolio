@@ -11,10 +11,10 @@
       <h1>toni bechayda</h1>
       <nav>
         <ul>
-          <li>home</li>
-          <li>about</li>
-          <li>now</li>
-          <li>resume</li>
+          <li><a href="/">home</a></li>
+          <li><a href="/about">about</a></li>
+          <li><a href="/now">now</a></li>
+          <li><a href="/cv">cv</a></li>
         </ul>
       </nav>
     </header>
@@ -26,11 +26,6 @@
           specialize in front-end development and writing code by hand. When I'm
           not writing code, I write documentation on processes and my daily
           life.
-        </p>
-        <p>
-          <strong><em>What else?</em></strong>
-          Here's <a href="">what I'm doing now</a> and
-          <a href="">my about page</a>.
         </p>
         <div class="hero-links">
           <a class="btn btn-primary" href="mailto:tmestrera@gmail.com"
@@ -47,75 +42,90 @@
       </section>
       <section class="project-list">
         <h2>projects</h2>
-
-        <details class="project">
-          <summary>Jeoparrdy</summary>
-          <img src="https://picsum.photos/720/300" alt="" srcset="" />
-          <p>Details here</p>
-          <p>Made with:</p>
-          <ul>
-            <li>Tool 1</li>
-            <li>Tool 2</li>
-            <li>Tool 3</li>
-          </ul>
-          <p>
-            <a class="btn btn-primary" href="">Demo</a>
-            <a
-              class="btn btn-secondary"
-              href="/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Source Code</a
-            >
-          </p>
+        <details class="project" name="project-item">
+          <summary>🧠 Jeoparrdy</summary>
+          <div class="project-detail">
+            <img src="https://picsum.photos/720/300" alt="" srcset="" />
+            <p>
+              A single-player trivia game that follows the same format as the TV
+              game show, Jeopardy. Written with jQuery with custom-made
+              questions stored in a JSON file.
+            </p>
+            <div class="project-cta">
+              <a
+                class="btn btn-primary"
+                href="https://tonsz.github.io/jeoparrdy/"
+                target="_blank"
+                >Play</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/tonsz/jeoparrdy/tree/master"
+                target="_blank"
+                >View Source Code</a
+              >
+            </div>
+          </div>
         </details>
-        <details class="project">
-          <summary>Click-board</summary>
-          <img src="https://picsum.photos/720/300" alt="" srcset="" />
-          <p>Details here</p>
-          <p>Made with:</p>
-          <ul>
-            <li>Tool 1</li>
-            <li>Tool 2</li>
-            <li>Tool 3</li>
-          </ul>
-          <p>
-            <a class="btn btn-primary" href="">Demo</a>
-            <a
-              class="btn btn-secondary"
-              href="/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Source Code</a
-            >
-          </p>
+        <details class="project" name="project-item">
+          <summary>🎨 Click Board</summary>
+          <div class="project-detail">
+            <img src="https://picsum.photos/720/300" alt="" srcset="" />
+            <p>
+              A pixel art canvas with a four-color palette. Written with jQuery.
+            </p>
+            <div class="project-cta">
+              <a
+                class="btn btn-primary"
+                href="https://tonsz.github.io/click-board/"
+                target="_blank"
+                >Play</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/tonsz/click-board"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View Source Code</a
+              >
+            </div>
+          </div>
         </details>
-        <details class="project">
-          <summary>Palitan Bay Re-Commerce App</summary>
-          <img src="https://picsum.photos/720/300" alt="" srcset="" />
-          <p>Details here</p>
-          <p>Made with:</p>
-          <ul>
-            <li>Tool 1</li>
-            <li>Tool 2</li>
-            <li>Tool 3</li>
-          </ul>
-          <p>
-            <a class="btn btn-primary" href="">Demo</a>
-            <a
-              class="btn btn-secondary"
-              href="/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Source Code</a
-            >
-          </p>
+        <details class="project" name="project-item">
+          <summary>🛍️ Palitan Bay Re-Commerce App</summary>
+          <div class="project-detail">
+            <img src="https://picsum.photos/720/300" alt="" srcset="" />
+            <p>
+              A mobile re-commerce platform for products trade or donation
+              transactions. Comes with product browsing/search, offer creation,
+              trade tracking, in-app messaging, user accounts and reviews. Built
+              with Flutter, Firebase, and Android Studio.
+            </p>
+            <p>
+              <em
+                >This project was me and my dear friends' undergraduate thesis.
+                For more information, kindly reach out.</em
+              >
+            </p>
+            <div class="project-cta">
+              <a class="btn btn-primary" href="mailto:tmestrera@gmail.com"
+                >Email me</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/tonsz/click-board"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View more screenshots</a
+              >
+            </div>
+          </div>
         </details>
       </section>
       <section class="toolkit">
         <h2>toolkit</h2>
         <ul>
-          <li>Sitecore</li>
+          <li>Sitecore CMS</li>
           <li>jQuery</li>
           <li>Javascript</li>
           <li>CSS</li>
@@ -132,10 +142,7 @@
           violent reactions? I'd love to hear it. Write to me on this address:
         </p>
         <h3><a href="mailto:tmestrera@gmail.com">tmestrera@gmail.com</a></h3>
-        <p>
-          I am also on <a href="http://">LinkedIn</a> and I have a
-          <a href="http://">GitHub account</a>, if that is your thing.
-        </p>
+        <p>:)</p>
       </section>
     </main>
     <footer>
@@ -146,3 +153,11 @@
     </footer>
   </body>
 </html>
+
+<!-- I am also on
+<a href="https://ph.linkedin.com/in/tmbechayda" target="_blank"
+  >LinkedIn</a
+>
+and I have a
+<a href="https://github.com/tonsz" target="_blank">GitHub account</a>,
+if that is your thing. -->
